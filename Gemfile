@@ -5,7 +5,7 @@ gem "rails", "~> 8.1.4"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
 # Database adapters. Rails picks one from the DATABASE_URL scheme (postgresql:// or mysql2://)
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.7"
 gem "mysql2", "~> 0.5"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
